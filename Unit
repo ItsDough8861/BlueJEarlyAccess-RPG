@@ -1,6 +1,7 @@
 import java.util.*;
 public class Unit
 {
+//These are 
     protected String name;
     protected Boolean armored;
     protected int health;
